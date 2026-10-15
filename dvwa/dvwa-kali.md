@@ -22,7 +22,7 @@ DVWA (Damn Vulnerable Web Application) est packagé nativement sur Kali depuis 2
 ├── /var/lib/mysql/                  # DB dvwa (user: dvwa/p@ssw0rd)  
 └── /usr/bin/{dvwa-start,dvwa-stop}  # Scripts systemd wrappers  
 
-```
+```sh
 dvwa-start → nginx@dvwa + php-fpm@42001 + mariadb → http://127.0.0.1:42001
 ```
 
@@ -34,18 +34,16 @@ dvwa-start → nginx@dvwa + php-fpm@42001 + mariadb → http://127.0.0.1:42001
 | RFI lab     | allow_url_include=On pool-specific, reboot-proofphp             |  
 
 ## Installation & Lifecycle
-```
 
+```sh
 sudo apt install dvwa  # 1.57 MB, deps: nginx php8.4-fpm mariadb
 sudo dvwa-start        # Lance services
 http://127.0.0.1:42001/setup.php → Create DB
 Login: admin/password  # Niveau Low pour RFI
 sudo dvwa-stop         # Nettoie tout
-```
 
  locate dvwa.conf  
 /var/lib/dpkg/info/dvwa.conffiles  
-                                                                                                                                                    
 
 ┌──(kali㉿kali)-[~] 
 └─$ more /var/lib/dpkg/info/dvwa.conffiles  
@@ -72,4 +70,6 @@ sudo nano /etc/php/8.4/fpm/php.ini
 allow_url_include = On  
 allow_url_fopen = On  
 
-https://www.linkedin.com/in/bosjr
+```
+
+[https://www.linkedin.com/in/bosjr](https://www.linkedin.com/in/bosjr)

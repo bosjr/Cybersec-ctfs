@@ -33,7 +33,7 @@ Le test doit permettre :
 
 ## 3. Information Gathering (WSTG-INFO)
 
-## Objectif
+## Objectif - 3. Information Gathering
 
 Cartographier l’application et identifier :
 
@@ -80,7 +80,7 @@ Rechercher :
 * tokens ;
 * logique métier côté client.
 
-## Outils
+## Outils - 3. Information Gathering
 
 * Burp Suite ;
 * navigateur ;
@@ -89,7 +89,7 @@ Rechercher :
 * WhatWeb;
 * DevTools navigateur
 
-## Livrables attendus
+## Livrables attendus - 3. Information Gathering
 
 * cartographie applicative ;
 * liste des endpoints ;
@@ -100,11 +100,11 @@ Rechercher :
 
 ## 4. Configuration and Deployment Management Testing (WSTG-CONF)
 
-## Objectif 
+## Objectif - 4. Configuration and Deployment Management Testing
 
 Identifier des défauts de configuration.
 
-## Tests attendus
+## Tests attendus - 4. Configuration and Deployment Management Testing
 
 ### Headers HTTP
 
@@ -132,16 +132,16 @@ Identifier :
 * informations techniques ;
 * erreurs verbose.
 
-## Livrables
+## Livrables - 4. Configuration and Deployment Management Testing
 
 * liste des mauvaises configurations ;
 * preuves ;
 * impact sécurité.
 
-## Outils
+## Outils - 4. Configuration and Deployment Management Testing
 
 | Outil | Usage |
-|------|------|
+| ------ | ------ |
 | curl | Vérification headers |
 | Nikto | Scan configuration |
 | Burp Repeater | Analyse réponses |
@@ -150,11 +150,11 @@ Identifier :
 
 ## 5. Identity Management Testing (WSTG-IDNT)
 
-## Objectif
+## Objectif - 5. Identity Management Testing
 
 Analyser la gestion des identités.
 
-## Tests attendus
+## Tests attendus - 5. Identity Management Testing
 
 ### Enumeration utilisateurs
 
@@ -172,16 +172,16 @@ Identifier :
 * comptes spéciaux ;
 * profils administrateurs.
 
-## Livrables
+## Livrables - 5. Identity Management Testing
 
 * techniques d’énumération ;
 * utilisateurs identifiés ;
 * preuves.
 
-## Outils
+## Outils - 5. Identity Management Testing
 
 | Outil | Usage |
-|------|------|
+| ------ | ------ |
 | Burp Intruder | Enumeration |
 | Postman | API testing |
 | ffuf | Fuzzing paramètres |
@@ -190,11 +190,11 @@ Identifier :
 
 ## 6. Authentication Testing (WSTG-ATHN)
 
-## Objectif
+## Objectif - 6. Authentication Testing
 
 Évaluer les mécanismes d’authentification.
 
-## Tests attendus
+## Tests attendus - 6. Authentication Testing
 
 ### Politique de mot de passe
 
@@ -229,17 +229,17 @@ Analyser :
 * stockage ;
 * secret faible.
 
-## Livrables
+## Livrables - 6. Authentication Testing
 
 * comptes compromis ;
 * vulnérabilités auth ;
 * captures Burp ;
 * PoC.
 
-## Outils
+## Outils - 6. Authentication Testing
 
 | Outil | Usage |
-|------|------|
+| ------ | ------ |
 | Burp Intruder | Brute Force |
 | Sqlmap | SQLi |
 | jwt_tool | JWT |
@@ -248,11 +248,11 @@ Analyser :
 
 ## 7. Authorization Testing (WSTG-ATHZ)
 
-## Objectif
+## Objectif - 7. Authorization Testing
 
 Identifier les défauts de contrôle d’accès.
 
-## Tests attendus
+## Tests attendus - 7. Authorization Testing
 
 ### Horizontal Privilege Escalation
 
@@ -270,13 +270,13 @@ Tester :
 * fonctions réservées ;
 * endpoints admin.
 
-## Livrables
+## Livrables - 7. Authorization Testing
 
 * ressources accessibles sans autorisation ;
 * preuves ;
 * impact métier.
 
-## Outils
+## Outils - 7. Authorization Testing
 
 | Outil           | Usage             |
 | --------------- | ----------------- |
@@ -288,11 +288,11 @@ Tester :
 
 ## 8. Session Management Testing (WSTG-SESS)
 
-## Objectif
+## Objectif - 8. Session Management Testing
 
 Analyser la gestion des sessions.
 
-## Tests attendus
+## Tests attendus - 8. Session Management Testing
 
 ### Analyse des cookies
 
@@ -318,7 +318,7 @@ Vérifier :
 * invalidation réelle ;
 * persistance session.
 
-## Livrables
+## Livrables - 8. Session Management Testing
 
 * défauts session ;
 * preuves ;
@@ -334,11 +334,11 @@ Vérifier :
 
 ## 9. Input Validation Testing (WSTG-INPV)
 
-## Objectif
+## Objectif - 9. Input Validation Testing
 
 Identifier les vulnérabilités d’injection.
 
-## Tests attendus
+## Tests attendus - 9. Input Validation Testing
 
 ### SQL Injection
 
@@ -372,7 +372,7 @@ Tester :
 * paramètres API ;
 * validation backend.
 
-## Livrables
+## Livrables - 9. Input Validation Testing
 
 * PoC ;
 * payloads ;
@@ -382,7 +382,7 @@ Tester :
 ## Outils (Input Validation - WSTG-INPV)
 
 | Outil | Usage |
-|------|------|
+| ------ | ------ |
 | Burp Suite (Repeater) | Tests manuels d’injection (SQLi, XSS, API) |
 | Burp Suite (Intruder) | Fuzzing automatisé des paramètres |
 | sqlmap | Détection et exploitation SQL Injection |
@@ -401,11 +401,11 @@ Tester :
 
 ## 10. Business Logic Testing (WSTG-BUSL)
 
-## Objectif
+## Objectif - 10. Business Logic Testing
 
 Identifier les failles métier.
 
-## Tests attendus
+## Tests attendus - 10. Business Logic Testing
 
 ### Manipulation panier
 
@@ -429,7 +429,7 @@ Tester :
 * réutilisation coupons ;
 * remises excessives.
 
-## Livrables
+## Livrables - 10. Business Logic Testing
 
 * scénarios d’abus ;
 * impacts métier ;
@@ -445,11 +445,11 @@ Tester :
 
 ## 11. Client-Side Testing (WSTG-CLNT)
 
-## Objectif
+## Objectif - 11. Client-Side Testing
 
 Analyser les mécanismes côté client.
 
-## Tests attendus
+## Tests attendus - 11. Client-Side Testing
 
 ### Local Storage
 
@@ -473,7 +473,7 @@ Identifier :
 * endpoints cachés ;
 * logique sécurité client-side.
 
-## Livrables
+## Livrables - 11. Client-Side Testing
 
 * données sensibles exposées ;
 * vulnérabilités DOM ;
@@ -489,7 +489,7 @@ Identifier :
 
 ## 12. Exploitation et validation
 
-## Objectif
+## Objectif - 12. Exploitation et validation
 
 Démontrer l’impact réel des vulnérabilités.
 
@@ -510,6 +510,10 @@ Démontrer l’impact réel des vulnérabilités.
 ---
 
 ## 13. Reporting final
+
+## Objectif - 13. Reporting final
+
+Définir le format et les critères de rapport final.
 
 ## Contenu attendu
 

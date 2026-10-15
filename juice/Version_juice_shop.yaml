@@ -1,0 +1,118 @@
+﻿# Version juice shop
+
+]
+└─$ curl -s http://127.0.0.1:42000/api/Challenges | jq -r '                                                                                              1 ⚙
+.data[]
+| [.name, .category, .difficulty, .key, .solved]
+| @tsv
+'
+API-only XSS    XSS     3       restfulXssChallenge     false
+Access Log      Observability Failures  4       accessLogDisclosureChallenge    false
+Admin Registration      Improper Input Validation       3       registerAdminChallenge  false
+Admin Section   Broken Access Control   2       adminSectionChallenge   false
+Arbitrary File Write    Vulnerable Components   6       fileWriteChallenge      false
+Bjoern's Favorite Pet   Broken Authentication   3       resetPasswordBjoernOwaspChallenge       false
+Blockchain Hype Security through Obscurity      5       tokenSaleChallenge      false
+NFT Takeover    Sensitive Data Exposure 2       nftUnlockChallenge      false
+Mint the Honey Pot      Improper Input Validation       3       nftMintChallenge        false
+Wallet Depletion        Miscellaneous   6       web3WalletChallenge     false
+Web3 Sandbox    Broken Access Control   1       web3SandboxChallenge    false
+Blocked RCE DoS Insecure Deserialization        5       rceChallenge    false
+CAPTCHA Bypass  Broken Anti Automation  3       captchaBypassChallenge  false
+Change Bender's Password        Broken Authentication   5       changePasswordBenderChallenge   false
+Christmas Special       Injection       4       christmasSpecialChallenge       false
+CSP Bypass      XSS     4       usernameXssChallenge    false
+Client-side XSS Protection      XSS     3       persistedXssUserChallenge       false
+Confidential Document   Sensitive Data Exposure 1       directoryListingChallenge       false
+DOM XSS XSS     1       localXssChallenge       false
+Database Schema Injection       3       dbSchemaChallenge       false
+Deprecated Interface    Security Misconfiguration       2       deprecatedInterfaceChallenge    false
+Easter Egg      Broken Access Control   4       easterEggLevelOneChallenge      false
+Email Leak      Sensitive Data Exposure 5       emailLeakChallenge      false
+Empty User Registration Improper Input Validation       2       emptyUserRegistration   false
+Ephemeral Accountant    Injection       4       ephemeralAccountantChallenge    false
+Error Handling  Security Misconfiguration       1       errorHandlingChallenge  true
+Expired Coupon  Improper Input Validation       4       manipulateClockChallenge        false
+Extra Language  Broken Anti Automation  5       extraLanguageChallenge  false
+Five-Star Feedback      Broken Access Control   2       feedbackChallenge       false
+Forged Coupon   Cryptographic Issues    6       forgedCouponChallenge   false
+Forged Feedback Broken Access Control   3       forgedFeedbackChallenge false
+Forged Review   Broken Access Control   3       forgedReviewChallenge   false
+Forged Signed JWT       Vulnerable Components   6       jwtForgedChallenge      false
+Forgotten Developer Backup      Sensitive Data Exposure 4       forgottenDevBackupChallenge     false
+Forgotten Sales Backup  Sensitive Data Exposure 4       forgottenBackupChallenge        false
+Frontend Typosquatting  Vulnerable Components   5       typosquattingAngularChallenge   false
+GDPR Data Erasure       Broken Authentication   3       ghostLoginChallenge     false
+GDPR Data Theft Sensitive Data Exposure 4       dataExportChallenge     false
+HTTP-Header XSS XSS     4       httpHeaderXssChallenge  false
+Imaginary Challenge     Cryptographic Issues    6       continueCodeChallenge   false
+Leaked Access Logs      Observability Failures  5       dlpPasswordSprayingChallenge    false
+Leaked Unsafe Product   Sensitive Data Exposure 4       dlpPastebinDataLeakChallenge    false
+Legacy Typosquatting    Vulnerable Components   4       typosquattingNpmChallenge       false
+Login Admin     Injection       2       loginAdminChallenge     true
+Login Amy       Sensitive Data Exposure 3       loginAmyChallenge       false
+Login Bender    Injection       3       loginBenderChallenge    false
+Login Bjoern    Broken Authentication   4       oauthUserPasswordChallenge      false
+Login Jim       Injection       3       loginJimChallenge       false
+Login MC SafeSearch     Sensitive Data Exposure 2       loginRapperChallenge    false
+Login Support Team      Security Misconfiguration       6       loginSupportChallenge   false
+Manipulate Basket       Broken Access Control   3       basketManipulateChallenge       false
+Misplaced Signature File        Observability Failures  4       misplacedSignatureFileChallenge false
+Multiple Likes  Broken Anti Automation  6       timingAttackChallenge   false
+Nested Easter Egg       Cryptographic Issues    4       easterEggLevelTwoChallenge      false
+NoSQL DoS       Injection       4       noSqlCommandChallenge   false
+NoSQL Exfiltration      Injection       5       noSqlOrdersChallenge    false
+NoSQL Manipulation      Injection       4       noSqlReviewsChallenge   false
+Outdated Allowlist      Unvalidated Redirects   1       redirectCryptoCurrencyChallenge false
+Password Strength       Broken Authentication   2       weakPasswordChallenge   false
+Payback Time    Improper Input Validation       3       negativeOrderChallenge  false
+Premium Paywall Cryptographic Issues    6       premiumPaywallChallenge false
+Privacy Policy  Miscellaneous   1       privacyPolicyChallenge  false
+Privacy Policy Inspection       Security through Obscurity      3       privacyPolicyProofChallenge     false
+Product Tampering       Broken Access Control   3       changeProductChallenge  false
+Reflected XSS   XSS     2       reflectedXssChallenge   false
+Repetitive Registration Improper Input Validation       1       passwordRepeatChallenge false
+Reset Bender's Password Broken Authentication   4       resetPasswordBenderChallenge    false
+Reset Bjoern's Password Broken Authentication   5       resetPasswordBjoernChallenge    false
+Reset Jim's Password    Broken Authentication   3       resetPasswordJimChallenge       false
+Reset Morty's Password  Broken Anti Automation  5       resetPasswordMortyChallenge     false
+Retrieve Blueprint      Sensitive Data Exposure 5       retrieveBlueprintChallenge      false
+SSRF    Broken Access Control   6       ssrfChallenge   false
+SSTi    Injection       6       sstiChallenge   false
+Score Board     Miscellaneous   1       scoreBoardChallenge     false
+Security Policy Miscellaneous   2       securityPolicyChallenge false
+Server-side XSS Protection      XSS     4       persistedXssFeedbackChallenge   false
+Steganography   Security through Obscurity      4       hiddenImageChallenge    false
+Successful RCE DoS      Insecure Deserialization        6       rceOccupyChallenge      false
+Supply Chain Attack     Vulnerable Components   5       supplyChainAttackChallenge      false
+Two Factor Authentication       Broken Authentication   5       twoFactorAuthUnsafeSecretStorageChallenge       false
+Unsigned JWT    Vulnerable Components   5       jwtUnsignedChallenge    false
+Upload Size     Improper Input Validation       3       uploadSizeChallenge     false
+Upload Type     Improper Input Validation       3       uploadTypeChallenge     false
+User Credentials        Injection       4       unionSqlInjectionChallenge      false
+Video XSS       XSS     6       videoXssChallenge       false
+View Basket     Broken Access Control   2       basketAccessChallenge   false
+Vulnerable Library      Vulnerable Components   4       knownVulnerableComponentChallenge       false
+Weird Crypto    Cryptographic Issues    2       weirdCryptoChallenge    false
+Allowlist Bypass        Unvalidated Redirects   4       redirectChallenge       false
+XXE Data Access XXE     3       xxeFileDisclosureChallenge      false
+XXE DoS XXE     5       xxeDosChallenge false
+Memory Bomb     Insecure Deserialization        5       yamlBombChallenge       false
+Zero Stars      Improper Input Validation       1       zeroStarsChallenge      false
+Missing Encoding        Improper Input Validation       1       missingEncodingChallenge        false
+Cross-Site Imaging      Security Misconfiguration       5       svgInjectionChallenge   false
+Exposed Metrics Observability Failures  1       exposedMetricsChallenge false
+Deluxe Fraud    Improper Input Validation       3       freeDeluxeChallenge     false
+CSRF    Broken Access Control   3       csrfChallenge   false
+Bonus Payload   XSS     1       xssBonusChallenge       false
+Reset Uvogin's Password Sensitive Data Exposure 4       resetPasswordUvoginChallenge    false
+Meta Geo Stalking       Sensitive Data Exposure 2       geoStalkingMetaChallenge        false
+Visual Geo Stalking     Sensitive Data Exposure 2       geoStalkingVisualChallenge      false
+Kill Chatbot    Vulnerable Components   5       killChatbotChallenge    false
+Poison Null Byte        Improper Input Validation       4       nullByteChallenge       false
+Bully Chatbot   Miscellaneous   1       bullyChatbotChallenge   false
+Local File Read Vulnerable Components   5       lfrChallenge    false
+Mass Dispel     Miscellaneous   1       closeNotificationsChallenge     false
+Security Advisory       Miscellaneous   3       csafChallenge   false
+Exposed credentials     Sensitive Data Exposure 2       exposedCredentialsChallenge     false
+Leaked API Key  Sensitive Data Exposure 5       leakedApiKeyChallenge   false
